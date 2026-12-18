@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these verified Lean 4 proofs or algorithmic folding modules, please cite this archive."
+title: "Formalized Conditional Critical-Line and Simple-Zero Bounds via 24-Detector Bilinear Folding and Unimodular Farey Locking (R87C)"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Yi"
+    email: "shanghaiafei61@gmail.com"
+    orcid: "https://orcid.org/0009-0009-7249-8489"
+version: "1.0.0-r87c-f200"
+date-released: "2026-12-18"
+license: "Apache-2.0"
+repository-code: "https://github.com/xbx61/riemann-zeta-fun-r87c"
+doi: "10.5281/zenodo.25364284"
+keywords:
+  - Riemann zeta function
+  - Lean 4
+  - formal verification
+  - critical-line zeros
+  - simple zeros

@@ -1,0 +1,38 @@
+Formalized Conditional Critical-Line and Simple-Zero Bounds (R87C-K24-S33-F200)
+Copyright 2026 Yi Liu (xbx61)
+
+This archive is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream Provenance & Attribution
+---------------------------------
+1. Original Proof Certificates (Apache-2.0):
+   Kristian Muri Knausgård — knausgard-rh-marked9m-compact-distinct and
+   knausgard-rh-marked9m-simple:
+   https://github.com/josusanmartin/riemann/tree/da03287216a6a4f9ce1ca2c3e1819f27cd3b0751/submissions/knausgard-rh-marked9m-compact-distinct
+   https://github.com/josusanmartin/riemann/tree/612a5e865d20c07b2252214725dc626e586b93ad/submissions/knausgard-rh-marked9m-simple
+   The original notices and mathematical provenance remain intact inside the
+   embedded Lean 4 proof sources.
+
+2. Verification Platform & RH Foundation:
+   Josu San Martin — riemannzeta.fun / josusanmartin/riemann verification
+   harness, Zeta23, and compact RH foundation (commit 72fead102f663d5c7a407964a13dc0cf9d977207),
+   building on grh-lean and Mathlib4.
+
+3. Independent Kernel Replay:
+   Verified in Lean 4.35.0 (default kernel / leanchecker) and nanoda_bin 0.4.32.
+
+4. Summary of R87C-K24-S33-F200 Modifications (Yi Liu, December 2026):
+   - Extended detector basis from K = 15 to K = 24 with exact rational LDL and
+     two-sided inverse certificates (H_scale = 12!).
+   - Replaced repeated rational tensor contractions in mixed-moment kernel
+     checks with a formally proved bilinear folding identity and fixed-denominator
+     integer arithmetic (fast_eq : fast = detGM), tailored 72-bit Gram scale
+     (S_int15), and exact 77-column width decoupling for Y1M (trN2_width_invariant).
+   - Refined all 13 PSD factor blocks (57,232 entries updated across 105,841
+     stored entries, including loc2/loc3) on the 2^-33 grid (sF = 33), preserving
+     split BP/EI checks and setting maxHeartbeats for structOK16 under sF = 33.
+   - Locked both track bounds to the unique 200-digit Farey unimodular optimal
+     rational lower bounds under q <= 10^200 - 1.
+
+No endorsement by riemannzeta.fun, upstream proof authors, or AI model providers
+is implied.

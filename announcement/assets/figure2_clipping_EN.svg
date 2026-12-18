@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 410" width="610" height="410">
+<title>Clipped singular-value cost</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, Noto Sans, DejaVu Sans, sans-serif">
+<line x1="60" y1="305" x2="533.0" y2="305" stroke="#e0e6eb" stroke-width="1"/>
+<text x="48" y="310" font-size="13" font-weight="normal" text-anchor="end" fill="#243746" >0</text>
+<line x1="60" y1="255" x2="533.0" y2="255" stroke="#e0e6eb" stroke-width="1"/>
+<text x="48" y="260" font-size="13" font-weight="normal" text-anchor="end" fill="#243746" >2</text>
+<line x1="60" y1="205" x2="533.0" y2="205" stroke="#e0e6eb" stroke-width="1"/>
+<text x="48" y="210" font-size="13" font-weight="normal" text-anchor="end" fill="#243746" >4</text>
+<line x1="60" y1="155" x2="533.0" y2="155" stroke="#e0e6eb" stroke-width="1"/>
+<text x="48" y="160" font-size="13" font-weight="normal" text-anchor="end" fill="#243746" >6</text>
+<line x1="60" y1="105" x2="533.0" y2="105" stroke="#e0e6eb" stroke-width="1"/>
+<text x="48" y="110" font-size="13" font-weight="normal" text-anchor="end" fill="#243746" >8</text>
+<line x1="60" y1="55" x2="533.0" y2="55" stroke="#e0e6eb" stroke-width="1"/>
+<text x="48" y="60" font-size="13" font-weight="normal" text-anchor="end" fill="#243746" >10</text>
+<line x1="60" y1="305" x2="60" y2="310" stroke="#243746"/>
+<text x="60" y="327" font-size="13" font-weight="normal" text-anchor="middle" fill="#243746" >0</text>
+<line x1="167.5" y1="305" x2="167.5" y2="310" stroke="#243746"/>
+<text x="167.5" y="327" font-size="13" font-weight="normal" text-anchor="middle" fill="#243746" >0.5</text>
+<line x1="275" y1="305" x2="275" y2="310" stroke="#243746"/>
+<text x="275" y="327" font-size="13" font-weight="normal" text-anchor="middle" fill="#243746" >1</text>
+<line x1="382.5" y1="305" x2="382.5" y2="310" stroke="#243746"/>
+<text x="382.5" y="327" font-size="13" font-weight="normal" text-anchor="middle" fill="#243746" >1.5</text>
+<line x1="490" y1="305" x2="490" y2="310" stroke="#243746"/>
+<text x="490" y="327" font-size="13" font-weight="normal" text-anchor="middle" fill="#243746" >2</text>
+<line x1="533.0" y1="305" x2="533.0" y2="310" stroke="#243746"/>
+<text x="533.0" y="327" font-size="13" font-weight="normal" text-anchor="middle" fill="#243746" >2.2</text>
+<path d="M60 45 V305 H545.0" fill="none" stroke="#243746" stroke-width="1.6"/>
+<path d="M 60.0000 305.0000 Q 296.5000 305.0000 533.0000 63.0000" fill="none" stroke="#9a6666" stroke-width="2.5" stroke-dasharray="8 5"/>
+<path d="M 60.0000 305.0000 Q 167.5000 305.0000 275.0000 255.0000 L 382.5000 205.0000 L 533.0000 205.0000" fill="none" stroke="#205e83" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="275" y1="305" x2="275" y2="255" stroke="#6b8595" stroke-dasharray="4 4" stroke-width="1.2"/>
+<circle cx="275" cy="255" r="4.5" fill="#205e83"/>
+<line x1="382.5" y1="305" x2="382.5" y2="205" stroke="#6b8595" stroke-dasharray="4 4" stroke-width="1.2"/>
+<circle cx="382.5" cy="205" r="4.5" fill="#205e83"/>
+<text x="457.75" y="193" font-size="16" font-weight="bold" text-anchor="middle" fill="#205e83" >Cap = 4</text>
+<text x="60" y="30" font-size="15" font-weight="normal" text-anchor="start" fill="#243746" >Cost</text>
+<text x="553.0" y="311" font-size="17" font-weight="normal" text-anchor="start" fill="#243746" >σ</text>
+<line x1="85" y1="352" x2="132" y2="352" stroke="#9a6666" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="142" y="357" font-size="15" font-weight="normal" text-anchor="start" fill="#243746" >Quadratic cost  2σ²</text>
+<line x1="85" y1="379" x2="132" y2="379" stroke="#205e83" stroke-width="3.5"/>
+<text x="142" y="384" font-size="15" font-weight="normal" text-anchor="start" fill="#243746" >Clipped cost  c(σ)</text>
+</g></svg>
